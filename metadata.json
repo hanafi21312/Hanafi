@@ -1,0 +1,6 @@
+{
+  "name": "Sahlim",
+  "description": "Sahlim (Sahabat Muslim) — Ekosistem Islam digital lengkap dengan Al-Qur'an, jadwal salat, kompas kiblat, streak salat, hadis, doa, tasbih, kalender Hijriah, zakat, dan SAHLIM AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

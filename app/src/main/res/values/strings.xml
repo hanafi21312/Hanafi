@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sahlim</string>
+    <string name="app_subtitle">Sahabat Muslim</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_quran">Al-Qur\'an</string>
+    <string name="nav_ibadah">Ibadah</string>
+    <string name="nav_ai">SAHLIM AI</string>
+    <string name="nav_profile">Profil</string>
+    <string name="btn_prayed">Saya Sudah Salat</string>
+    <string name="ai_firebase_notice">Mode Contoh Offline: Jawaban AI generatif penuh dengan Gemini memerlukan pengaktifan Firebase AI Logic.</string>
+</resources>
